@@ -1,0 +1,9 @@
+/target/
+/.idea/
+*.iml
+/out/
+*.class
+
+# OS
+Thumbs.db
+.DS_Store
